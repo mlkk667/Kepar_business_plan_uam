@@ -1,4 +1,4 @@
-# Document 3 — Plan de trésorerie prévisionnel
+# Document 3 : Plan de trésorerie prévisionnel
 
 ## Objectif
 
