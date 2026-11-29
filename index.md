@@ -1,4 +1,4 @@
-# KEPAR — Business plan
+# KEPAR Business plan
 
 ## Une plateforme numérique au service de la gestion des problèmes territoriaux
 
