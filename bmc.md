@@ -1,4 +1,4 @@
-# Business Model Canvas — KEPAR
+# Business Model Canvas : KEPAR
 
 ## Présentation
 
