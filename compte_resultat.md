@@ -1,4 +1,4 @@
-# Document 2 — Compte de résultat prévisionnel
+# Document 2 : Compte de résultat prévisionnel
 
 ## Objectif
 
